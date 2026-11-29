@@ -1,18 +1,15 @@
-# 红果果 · iOS 安装包
+# 红果果
 
-这个仓库只放 **红果果** iOS 客户端的安装包，源码在私有仓库。
+一款 iOS 26 液态玻璃风格的短剧客户端，从找剧到看剧一条线：发现、分区、刷剧、搜索、播放、收藏与历史。
 
-## 下载
+| 发现 | 详情 | 播放 |
+| --- | --- | --- |
+| <img src="screenshots/01-discover.jpg" width="240"> | <img src="screenshots/05-detail.jpg" width="240"> | <img src="screenshots/04-player.jpg" width="240"> |
 
-到 [Releases](../../releases) 选最新版本：
+| 刷剧 | 刷剧 · 视频 | 分区 |
+| --- | --- | --- |
+| <img src="screenshots/12-shuffle.jpg" width="240"> | <img src="screenshots/13-shuffle-video.jpg" width="240"> | <img src="screenshots/11-browse.jpg" width="240"> |
 
-| 文件 | 用途 |
+| 搜索 | 我的 |
 | --- | --- |
-| `Hongguo-<版本>-<构建号>-unsigned.ipa` | 未签名包，用 Sideloadly / AltStore / 自有证书重签后安装 |
-| `Hongguo-<版本>-<构建号>-dev.ipa` | 开发签名包，需设备已在开发者账号下登记 |
-
-App 内「设置 → 检查更新」读的就是本仓库最新 Release 的 `latest.json`，不需要登录 GitHub。
-
-## 说明
-
-红果果是第三方客户端，与红果官方无隶属关系；品牌、剧集与播放内容归各自权利方所有。仅用于学习与个人使用。
+| <img src="screenshots/02-search.jpg" width="240"> | <img src="screenshots/03-profile.jpg" width="240"> |
